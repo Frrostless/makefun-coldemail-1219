@@ -1,9 +1,9 @@
-"""Cold-email subject formula entry, final set v2: owner question."""
+"""Cold-email subject formula entry, final set v3: found-three list."""
 
 import os
 
-ENTRY = """Formula: "Quick question, [Name]: who owns [specific thing] at [company]?"
-Example: "Quick question, Maya: who owns abandoned-cart emails at Northwind?" """
+ENTRY = """Formula: "[Name], I found 3 [problems] on [page] — want the list?"
+Example: "Maya, I found 3 checkout errors on Northwind's payment page — want the list?" """
 
 
 def main():
