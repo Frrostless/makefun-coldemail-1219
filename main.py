@@ -1,9 +1,9 @@
-"""Cold-email subject formula entry, final set v3: found-three list."""
+"""Cold-email subject formula entry, final set v4: yesterday's number."""
 
 import os
 
-ENTRY = """Formula: "[Name], I found 3 [problems] on [page] — want the list?"
-Example: "Maya, I found 3 checkout errors on Northwind's payment page — want the list?" """
+ENTRY = """Formula: "[Name]: [number] [customers] hit [problem] yesterday"
+Example: "Maya: 44 shoppers hit Northwind's payment error yesterday" """
 
 
 def main():
