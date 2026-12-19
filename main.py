@@ -1,9 +1,9 @@
-"""Cold-email subject formula entry, final set v4: yesterday's number."""
+"""Cold-email subject formula entry, final set v5 champion: metric leak, 12-min fix."""
 
 import os
 
-ENTRY = """Formula: "[Name]: [number] [customers] hit [problem] yesterday"
-Example: "Maya: 44 shoppers hit Northwind's payment error yesterday" """
+ENTRY = """Formula: "[Name], [metric] [problem] at [company] — worth a 12-min fix?"
+Example: "Maya, 312 abandoned carts weekly at Northwind — worth a 12-min fix?" """
 
 
 def main():
